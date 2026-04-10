@@ -16,10 +16,13 @@ for (let index = 0; index < monthDays.length; index++) {
     const day = monthDays[index];
     const dayList = document.createElement('li');
     dayList.innerText = day;
-    dayList.className = 'day';
+    dayList.classList.add('day');
     daysUl.appendChild(dayList)
     if(day === 24 || day === 25 || day === 31){
-        dayList.className = 'day holiday';
+        dayList.classList.add('holiday');
+    }
+    if(day === 4 || day === 11 || day === 18 || day === 25){
+        dayList.classList.add('friday');
     }
 }
 document.body.appendChild(daysUl)
