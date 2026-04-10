@@ -16,6 +16,7 @@ for (let index = 0; index < monthDays.length; index++) {
     const day = monthDays[index];
     const dayList = document.createElement('li');
     dayList.innerText = day;
+    dayList.className = 'day';
     daysUl.appendChild(dayList)
 }
 document.body.appendChild(daysUl)
