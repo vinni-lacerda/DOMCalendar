@@ -18,6 +18,9 @@ for (let index = 0; index < monthDays.length; index++) {
     dayList.innerText = day;
     dayList.className = 'day';
     daysUl.appendChild(dayList)
+    if(day === 24 || day === 25 || day === 31){
+        dayList.className = 'day holiday';
+    }
 }
 document.body.appendChild(daysUl)
 console.log(daysUl);
