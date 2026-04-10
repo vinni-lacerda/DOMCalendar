@@ -26,4 +26,15 @@ for (let index = 0; index < monthDays.length; index++) {
     }
 }
 document.body.appendChild(daysUl)
-console.log(daysUl);
+
+const button = document.createElement('button');
+button.innerText = 'Holidays';
+button.addEventListener("click", () => {
+    const holidays = document.querySelectorAll('.holiday');
+
+    holidays.forEach((holiday)=> {
+        holiday.classList.toggle('vermelho');
+    });
+});
+document.body.appendChild(button);
+// console.log(daysUl);
