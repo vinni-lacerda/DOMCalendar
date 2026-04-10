@@ -1,0 +1,126 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(238, 238, 238);
+  text-align: center;
+}
+
+/* HEADER */
+h1 {
+  margin: 20px 0;
+}
+
+/* CONTAINER */
+#calendar-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* DIAS DA SEMANA */
+.week-days {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.week-days li {
+  width: 14%;
+  font-weight: bold;
+}
+
+/* DIAS DO CALENDÁRIO */
+#days {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.day {
+  width: 14.28%;
+  height: 60px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* HOVER (zoom) */
+.day:hover {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* FERIADOS */
+.holiday {
+  background-color: rgb(238, 238, 238);
+}
+
+/* SEXTAS */
+.friday {
+  color: blue;
+}
+
+/* BOTÕES */
+.buttons-container {
+  margin: 20px 0;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background-color: rgb(0, 119, 255);
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: rgb(0, 90, 190);
+}
+
+/* TAREFAS */
+#tasks-container {
+  margin-top: 20px;
+}
+
+.task {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* BOLINHA DE COR */
+.task-color {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-left: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+/* INPUT */
+#task-input {
+  padding: 5px;
+  margin-right: 5px;
+}
+
+/* SELEÇÃO DE COR */
+.selected {
+  border: 2px solid black;
+}
