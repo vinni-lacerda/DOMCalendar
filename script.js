@@ -37,4 +37,26 @@ button.addEventListener("click", () => {
     });
 });
 document.body.appendChild(button);
+
+const fridayButton = document.createElement('button');
+fridayButton.innerText = 'Sexta-feira';
+let isActive = false;
+let originalValues = [];
+
+fridayButton.addEventListener("click", () => {
+    const fridays = document.querySelectorAll('.friday');
+    if(!isActive){
+        fridays.forEach((friday) =>{
+            originalValues.push(friday.innerText);
+            friday.innerText = 'Sextou!'
+        });
+        isActive = true;
+    } else {
+        fridays.forEach((friday, index) =>{
+            friday.innerText = originalValues[index];
+        });
+        isActive = false;
+    }
+});
+document.body.appendChild(fridayButton);
 // console.log(daysUl);
