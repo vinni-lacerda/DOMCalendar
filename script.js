@@ -59,4 +59,15 @@ fridayButton.addEventListener("click", () => {
     }
 });
 document.body.appendChild(fridayButton);
-// console.log(daysUl);
+
+const days = document.querySelectorAll('.day');
+days.forEach(day => {
+    day.addEventListener("mouseover", () => {
+        day.style.fontSize = '20px';
+    });
+});
+days.forEach((day) => {
+    day.addEventListener("mouseout", ()=> {
+        day.style.fontSize = '16px';
+    });
+});
