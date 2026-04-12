@@ -91,3 +91,14 @@ const g = Math.floor(Math.random() * 256);
 const b = Math.floor(Math.random() * 256);
 colorDiv.style.backgroundColor = `rgb(${r}, ${g}, ${b}`;
 document.body.appendChild(colorDiv);
+
+let storageValue = '';
+colorDiv.addEventListener("click", (event) => {
+    storageValue = event.target.style.backgroundColor;
+});
+
+days.forEach((day) => {
+    day.addEventListener('click', () => {
+        day.style.backgroundColor = storageValue;
+    });
+});
