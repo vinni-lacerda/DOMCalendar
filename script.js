@@ -71,3 +71,15 @@ days.forEach((day) => {
         day.style.fontSize = '16px';
     });
 });
+
+const input = document.createElement('input');
+document.body.appendChild(input);
+const addButton = document.createElement('button');
+addButton.innerText = 'Adicionar';
+document.body.appendChild(addButton);
+
+addButton.addEventListener('click', () => {
+    const span = document.createElement('span');
+    span.innerText = input.value;
+    document.body.appendChild(span);    
+});
