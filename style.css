@@ -127,3 +127,9 @@ button:hover {
 .selected {
   border: 2px solid black;
 }
+.color-div{
+  width: 50px;
+  height: 50px;
+  background-color: rgb(10, 20, 40);
+  margin: auto;
+}
